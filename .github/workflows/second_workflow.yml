@@ -1,0 +1,10 @@
+name: second workflow
+on: push
+jobs:
+  second-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hellow github action
+        run: echo "This is a first workflow github actions"
+      - name: Hellow github second 
+        run: echo "This is a second workflow github actions"  
